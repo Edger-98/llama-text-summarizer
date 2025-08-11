@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+
+# macOS
+.DS_Store
+
+# VSCode settings
+.vscode/
+
+# Streamlit cache
+.streamlit/
+
+# Ollama models or cache
+.ollama/
